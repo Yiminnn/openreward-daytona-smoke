@@ -1,0 +1,5 @@
+daytona
+fastapi>=0.115.12
+openreward
+pydantic>=2
+uvicorn>=0.34.3
